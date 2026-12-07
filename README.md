@@ -40,6 +40,24 @@ uv pip install -p .venv/bin/python --no-deps faster-whisper
 
 The first run downloads the model (about 1.6 GB) from Hugging Face.
 
+Register the app and its Alt+W shortcut:
+
+```sh
+./install.sh
+```
+
+If Alt+W does not respond, log out and in, or set it by hand in System Settings > Keyboard > Shortcuts > Add New > Application > Whismer.
+
+## Configuration
+
+`~/.config/whismer/config.json`:
+
+```json
+{ "persist": false, "model": "large-v3-turbo" }
+```
+
+`persist` is the Keep loaded toggle. `model` takes any `faster-whisper` model name.
+
 ## Tests
 
 ```sh
