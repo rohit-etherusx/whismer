@@ -1,0 +1,9 @@
+ctranslate2
+tokenizers
+huggingface-hub
+av
+tqdm
+sounddevice
+numpy
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
